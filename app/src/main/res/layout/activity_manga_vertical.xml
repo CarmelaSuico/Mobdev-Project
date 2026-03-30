@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_margin="10dp">
+
+
+    <LinearLayout
+        android:id="@+id/mangas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        android:clickable="true"
+        android:focusable="true">
+        <ImageView
+            android:id="@+id/mangaimg"
+            android:layout_width="150dp"
+            android:layout_height="200dp"
+            tools:srcCompat="@drawable/onepiece" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginRight="10dp"
+            android:orientation="vertical">
+
+<!--            mange name-->
+            <TextView
+                android:id="@+id/mangatxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="One piece"
+                android:textColor="@color/black"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+<!--            mange description-->
+            <TextView
+                android:id="@+id/mangades"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/black"
+                android:textSize="13sp"
+                android:justificationMode="inter_character"
+                android:text="It follows the adventures of Monkey D. Luffy and his crew, the Straw Hats, as he explores the Grand Line in search of the mythical treasure known as the One Piece to become the next King of the Pirates." />
+
+<!--            mange author-->
+            <TextView
+                android:id="@+id/mangaauthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="10dp"
+                android:textColor="@color/black"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:text="Author: Eiichiro Oda" />
+
+            <TextView
+                android:id="@+id/mangagenre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Genre: Shonen, Adventure, Fastasy"/>
+
+        </LinearLayout>
+    </LinearLayout>
+
+
+</LinearLayout>

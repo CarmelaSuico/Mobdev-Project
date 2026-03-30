@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MangaDetails"
+    android:orientation="vertical">
+
+<!--    top portion-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="129dp"
+        android:orientation="horizontal"
+        android:background="@drawable/buttom_stoke">
+
+
+        <ImageButton
+            android:id="@+id/btnback"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginVertical="70dp"
+            android:layout_marginHorizontal="20dp"
+            android:scaleType="centerCrop"
+            android:background="@color/cardview_light_background"
+            app:srcCompat="@drawable/arrow_back_ios_24px" />
+
+    </LinearLayout>
+
+    <!--    Manga Details-->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="10dp">
+
+            <!--        MANGA IMAGE VIEW -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="300dp"
+                android:layout_height="340dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="0dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="10dp">
+
+                <ImageView
+                    android:id="@+id/mangeimg"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    app:srcCompat="@drawable/onepiece" />
+            </androidx.cardview.widget.CardView>
+
+            <!--        Genre manga-->
+            <TextView
+                android:id="@+id/mangatxtgenre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:alpha="0.5"
+                android:text="Shonen, Adventure, Fastasy" />
+
+            <!--        manga title-->
+            <TextView
+                android:id="@+id/mangatxttitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:textSize="25sp"
+                android:text="One Piece" />
+
+            <!--        mange author-->
+            <TextView
+                android:id="@+id/mangatxtauthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:alpha="0.5"
+                android:text="Eiichiro Oda" />
+
+            <!--        manga description-->
+            <TextView
+                android:id="@+id/mangatxtdecs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/black"
+                android:alpha="0.7"
+                android:text="description" />
+
+            <TextView
+                android:id="@+id/mangatxtepisode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textSize="20sp"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:background="@drawable/buttom_stoke"
+                android:text="Episode" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerview"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</LinearLayout>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Loginpage"
+    android:orientation="vertical">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="130dp"
+        android:orientation="horizontal"
+        android:background="@drawable/buttom_stoke">
+
+
+        <ImageButton
+            android:id="@+id/btnback"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginVertical="70dp"
+            android:layout_marginHorizontal="20dp"
+            android:scaleType="centerCrop"
+            android:background="@color/cardview_light_background"
+            app:srcCompat="@drawable/arrow_back_ios_24px" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:layout_marginTop="80dp"
+            android:text="Email Login" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="199dp"
+        android:layout_height="22dp"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_margin="20dp"
+        android:text="EMAIL ADDRESS" />
+
+    <EditText
+        android:id="@+id/edemailadd"
+        android:layout_width="376dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:background="@drawable/full_stroke"
+        android:inputType="textEmailAddress" />
+
+    <TextView
+        android:layout_width="199dp"
+        android:layout_height="22dp"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_margin="20dp"
+        android:text="PASSWORD" />
+
+    <EditText
+        android:id="@+id/edpassword"
+        android:layout_width="376dp"
+        android:layout_height="60dp"
+        android:layout_gravity="center"
+        android:background="@drawable/full_stroke"
+        android:inputType="textPassword" />
+
+    <Button
+        android:id="@+id/btnlogin"
+        android:layout_width="350dp"
+        android:layout_height="50dp"
+        android:backgroundTint="#00E63E"
+        android:textColor="@color/black"
+        app:cornerRadius="8dp"
+        android:layout_marginTop="250dp"
+        android:layout_gravity="center"
+        android:text="Log in" />
+
+    <TextView
+        android:id="@+id/txtsigin"
+        android:layout_width="170dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="5dp"
+        android:textColor="#808080"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:text="Don't have an account?" />
+
+
+</LinearLayout>

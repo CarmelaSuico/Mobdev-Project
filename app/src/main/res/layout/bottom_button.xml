@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="70dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="bottom">
+
+
+    <!--this is the bottom buttons-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:padding="5dp"
+        android:gravity="center"
+        android:background="@drawable/top_stroke">
+
+        <!--        HOME ICON-->
+        <LinearLayout
+            android:layout_width="85dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/btnhome"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:src="@drawable/home_24px"
+                android:background="@color/white"
+                app:tint="@color/nav_color"
+                android:scaleType="fitCenter"/>
+
+            <TextView
+                android:id="@+id/txthome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="HOME" />
+        </LinearLayout>
+
+        <!--        SEARCH ICON-->
+        <LinearLayout
+            android:layout_width="85dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/btnsearch"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:src="@drawable/search_24px"
+                android:background="@color/white"
+                app:tint="@color/nav_color"
+                android:scaleType="fitCenter"/>
+
+            <TextView
+                android:id="@+id/txtsearch"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="SEARCH" />
+        </LinearLayout>
+
+        <!--        CHAT ICON-->
+        <LinearLayout
+            android:layout_width="85dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/btnchat"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:src="@drawable/chat_24px"
+                android:background="@color/white"
+                app:tint="@color/nav_color"
+                android:scaleType="fitCenter"/>
+
+            <TextView
+                android:id="@+id/txtchat"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="CHAT" />
+        </LinearLayout>
+
+        <!--        PROFILE ICON-->
+        <LinearLayout
+            android:layout_width="85dp"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <ImageButton
+                android:id="@+id/btnprofile"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:src="@drawable/person_24px"
+                android:background="@color/white"
+                android:scaleType="fitCenter"/>
+
+            <TextView
+                android:id="@+id/txtprofile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                app:tint="@color/nav_color"
+                android:text="PROFILE" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
